@@ -10,4 +10,4 @@
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; ${\textsf{\color{#F2903E}𝖭𝗈𝗐 𝖯𝗅𝖺𝗒𝗂𝗇𝗀 . . .}}$
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [Al Bowlly - Au Revoir but Not Goodbye (SPOTISAVER).mp3](https://github.com/user-attachments/files/36464826/Al.Bowlly.-.Au.Revoir.but.Not.Goodbye.SPOTISAVER.mp3)
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [![Au Revoir But Not Good Bye - Al Bowlly](https://user76924.na.imgto.link/public/20261216/83e6e6d0a1e777ed5d3fefac-ab67616d00001e02b64b3bede8c09460e548231e.avif)](https://open.spotify.com/intl-tr/track/0JdiiGPqrAqAsI545V8PpH?si=440ef194a6b249cc)
