@@ -2,7 +2,7 @@
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;𝖶𝖾𝗅𝖼𝗈𝗆𝖾 𝗍𝗈 𝗍𝗁𝖾 𝖳𝗁𝖺𝗅𝖺𝗌𝗌𝖺 𝖡𝗋𝗈𝖺𝖽𝖼𝖺𝗌𝗍𝗂𝗇𝗀 𝖱𝖺𝖽𝗂𝗈 !
 <br>
-&emsp;&emsp;&emsp;&emsp;&emsp; 𝖡𝗋𝗈𝗎𝗀𝗁𝗍 𝗍𝗈 𝗒𝗈𝗎 𝖻𝗒...
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;𝖡𝗋𝗈𝗎𝗀𝗁𝗍 𝗍𝗈 𝗒𝗈𝗎 𝖻𝗒...
 <br>
 &emsp;&emsp;&emsp;&emsp;&emsp;𝖠𝗌𝗁 𝖱𝖺𝗒 𝖣𝗂𝗈 !
                         
