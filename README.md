@@ -8,4 +8,4 @@
                         
 <img width="1600" height="990" alt="WhatsApp Image 2026-12-16 at 20 43 29" src="https://github.com/user-attachments/assets/caec1ffc-75e1-45f7-8555-94682b1b3015" />
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; ${\textsf{\color{#F29003E}𝖭𝗈𝗐 𝖯𝗅𝖺𝗒𝗂𝗇𝗀 . . .}}$
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; ${\textsf{\color{#F29003E}𝖭𝗈𝗐 𝖯𝗅𝖺𝗒𝗂𝗇𝗀 . . .}}$
