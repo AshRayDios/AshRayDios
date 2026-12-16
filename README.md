@@ -10,7 +10,7 @@
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; ${\textsf{\color{#F2903E}𝖭𝗈𝗐 𝖯𝗅𝖺𝗒𝗂𝗇𝗀 . . .}}$
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [![Au Revoir But Not Good Bye - Al Bowlly](https://user76924.na.imgto.link/public/20261216/83e6e6d0a1e777ed5d3fefac-ab67616d00001e02b64b3bede8c09460e548231e.avif)](https://open.spotify.com/intl-tr/track/0JdiiGPqrAqAsI545V8PpH?si=440ef194a6b249cc)
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [![Au Revoir But Not Good Bye - Al Bowlly](https://user76924.na.imgto.link/public/20261216/83e6e6d0a1e777ed5d3fefac-ab67616d00001e02b64b3bede8c09460e548231e.avif)](https://open.spotify.com/intl-tr/track/0JdiiGPqrAqAsI545V8PpH?si=440ef194a6b249cc)
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; ${\textsf{\color{#832B71}၊၊||၊ 𝖠𝗎 𝖱𝖾𝗏𝗈𝗂𝗋 𝖡𝗎𝗍 𝖭𝗈𝗍 𝖦𝗈𝗈𝖽 𝖡𝗒𝖾 - 𝖠𝗅 𝖡𝗈𝗐𝗅𝗅𝗒 ၊၊||၊ }}$
 
