@@ -1,4 +1,4 @@
-                                                                 .ılılı.lılı. 
+                                                             .ılılı.lılı. 
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; ${\textsf{\color{#F2BD90}𝖶𝖾𝗅𝖼𝗈𝗆𝖾 𝗍𝗈 𝗍𝗁𝖾 𝖳𝗁𝖺𝗅𝖺𝗌𝗌𝖺 𝖡𝗋𝗈𝖺𝖽𝖼𝖺𝗌𝗍𝗂𝗇𝗀 𝖱𝖺𝖽𝗂𝗈 !}}$
 <br>
